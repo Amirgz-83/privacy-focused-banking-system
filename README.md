@@ -1,139 +1,59 @@
-
 # Privacy-Focused Banking System
 
-**Academic Software Engineering Project**
+**Academic Software Engineering Project | Requirements Engineering | UML | Privacy by Design**
 
 ## Overview
 
-An academic software engineering project focused on requirements engineering, privacy-by-design, security requirements, and UML-based modeling of a digital banking system.
+An academic requirements analysis and system design project exploring privacy and security requirements for a proposed digital banking system.
 
-The project explores how privacy, security, and controlled access can be incorporated into the design of banking services.
+## Scope
 
-## Project Objectives
-
-- Analyze functional and non-functional requirements.
-- Incorporate privacy-by-design principles.
-- Define authentication and authorization requirements.
-- Model banking operations and security workflows.
-- Document system behavior using UML diagrams.
-
-## System Scope
-
-- Customer and account management
-- Balance inquiries and money transfers
-- Transaction history
-- Personal information management
-- User consent management
-- Authentication and authorization
-- Security monitoring and audit logging
-
-## Security and Privacy Design
-
-- Role-Based Access Control (RBAC)
-- Multi-Factor Authentication (MFA)
-- Sensitive data encryption requirements
-- User consent management
-- Secure communication requirements
-- Suspicious activity detection requirements
-- Audit trails and access monitoring
-
-## Engineering Documentation
-
-- Vision Document
-- Project Glossary
-- Software Requirements Specification (SRS)
-- Functional and Non-Functional Requirements
-
-## UML Modeling
-
-- Use Case Diagrams
-- Activity Diagrams
-- Class Diagrams
-- Sequence Diagrams
-- Communication Diagrams
-- State Machine Diagrams
-
-## My Contributions
-
-- Requirements analysis and specification.
-- Documentation of functional and non-functional requirements.
-- Privacy and security requirements modeling.
-- UML-based system modeling.
-- Role-based access control workflow design.
-
-
-## Project Deliverables
-
-| Deliverable | Description |
-|---|---|
-| Vision Document | Project objectives, stakeholders, and system scope |
-| Glossary | System terminology and domain concepts |
-| SRS | Software requirements and system specification |
-| UML Diagrams | 72 diagrams across six UML modeling categories |
+- Customer and account management, balance inquiries, transfers and transaction history.
+- Authentication, role-based access control (RBAC), consent management and access history.
+- Security monitoring, audit logging and secure communication requirements.
 
 ## Documentation
 
-- [Vision Document](docs/Vision.pdf)
-- [Project Glossary](docs/Glossary.pdf)
-- [Software Requirements Specification](docs/SRS.pdf)
+| Document | Description |
+|---|---|
+| [Vision](docs/Vision.pdf) | Project scope, stakeholders and objectives |
+| [Glossary](docs/Glossary.pdf) | Domain terminology |
+| [Software Requirements Specification](docs/SRS.pdf) | Functional and non-functional requirements |
 
-The original academic documentation is written in Persian.
-Selected UML diagrams use English technical terminology.
+The original documentation is in Persian; selected UML diagrams use English technical terminology.
+
+## UML Models
+
+| Category | Diagrams |
+|---|---:|
+| [Use Case](diagrams/use-case/) | 12 |
+| [Activity](diagrams/activity/) | 12 |
+| [Class](diagrams/class/) | 12 |
+| [Sequence](diagrams/sequence/) | 12 |
+| [Communication](diagrams/communication/) | 12 |
+| [State Machine](diagrams/state-machine/) | 12 |
 
 ## Selected Security and Privacy Models
 
-### Role-Based Access Control (RBAC)
+### Role-Based Access Control
 
-The role management model describes administrative
-role modifications, permission updates, and audit logging.
+![Role management communication diagram](diagrams/communication/role-management.png)
 
-![RBAC Communication Diagram](diagrams/communication/role-management.png)
+### Multi-Factor Authentication
 
-### Multi-Factor Authentication (MFA)
+![Authentication class diagram](diagrams/class/multi-factor-authentication.png)
 
-The authentication model describes authentication
-services, OTP generation and validation, and notifications.
+### Consent Management
 
-![MFA Class Diagram](diagrams/class/multi-factor-authentication.png)
-
-### User Consent Management
-
-The consent management model describes retrieving,
-updating, and recording user consent decisions.
-
-![Consent Management Diagram](diagrams/communication/consent-management.png)
-
-## UML Diagram Collection
-
-| Diagram Type | Number |
-|---|---:|
-| Use Case | 12 |
-| Activity | 12 |
-| Class | 12 |
-| Sequence | 12 |
-| Communication | 12 |
-| State Machine | 12 |
-| **Total** | **72** |
-
-
+![Consent management communication diagram](diagrams/communication/consent-management.png)
 
 ## Project Status
 
-Completed academic requirements analysis and system design.
+Academic analysis and design documentation. This repository does not contain an executable banking application, deployed services, or implementation test results.
 
-This repository represents the analysis and design phase of a proposed banking system. It does not claim to provide an implemented, deployed, or production-ready banking application.
+## Academic Context and Portfolio
 
-## Academic Context
-
-B.Sc. in Computer Engineering
-
-Islamic Azad University, Science and Research Branch
-
-2026
-
-## Author
-
-Amirhossein Goudarzi
+Amirhossein Goudarzi — B.Sc. Computer Engineering, Islamic Azad University, Science and Research Branch (2026).
 
 - [GitHub Profile](https://github.com/Amirgz-83)
 - [Academic Portfolio](https://drive.google.com/drive/folders/1TVQPGc762U7eifwYbsXaxr45KKrOTgXE)
