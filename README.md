@@ -1,59 +1,83 @@
+
 # Privacy-Focused Banking System
 
-**Academic Software Engineering Project | Requirements Engineering | UML | Privacy by Design**
+**Academic Software Engineering Project**
 
 ## Overview
 
-An academic requirements analysis and system design project exploring privacy and security requirements for a proposed digital banking system.
+An academic software engineering project focused on requirements engineering, privacy-by-design, security requirements, and UML-based modeling of a digital banking system.
 
-## Scope
+The project explores how privacy, security, and controlled access can be incorporated into the design of banking services.
 
-- Customer and account management, balance inquiries, transfers and transaction history.
-- Authentication, role-based access control (RBAC), consent management and access history.
-- Security monitoring, audit logging and secure communication requirements.
+## Project Objectives
 
-## Documentation
+- Analyze functional and non-functional requirements.
+- Incorporate privacy-by-design principles.
+- Define authentication and authorization requirements.
+- Model banking operations and security workflows.
+- Document system behavior using UML diagrams.
 
-| Document | Description |
-|---|---|
-| [Vision](docs/Vision.pdf) | Project scope, stakeholders and objectives |
-| [Glossary](docs/Glossary.pdf) | Domain terminology |
-| [Software Requirements Specification](docs/SRS.pdf) | Functional and non-functional requirements |
+## System Scope
 
-The original documentation is in Persian; selected UML diagrams use English technical terminology.
+- Customer and account management
+- Balance inquiries and money transfers
+- Transaction history
+- Personal information management
+- User consent management
+- Authentication and authorization
+- Security monitoring and audit logging
 
-## UML Models
+## Security and Privacy Design
 
-| Category | Diagrams |
-|---|---:|
-| [Use Case](diagrams/use-case/) | 12 |
-| [Activity](diagrams/activity/) | 12 |
-| [Class](diagrams/class/) | 12 |
-| [Sequence](diagrams/sequence/) | 12 |
-| [Communication](diagrams/communication/) | 12 |
-| [State Machine](diagrams/state-machine/) | 12 |
+- Role-Based Access Control (RBAC)
+- Multi-Factor Authentication (MFA)
+- Sensitive data encryption requirements
+- User consent management
+- Secure communication requirements
+- Suspicious activity detection requirements
+- Audit trails and access monitoring
 
-## Selected Security and Privacy Models
+## Engineering Documentation
 
-### Role-Based Access Control
+- Vision Document
+- Project Glossary
+- Software Requirements Specification (SRS)
+- Functional and Non-Functional Requirements
 
-![Role management communication diagram](diagrams/communication/role-management.png)
+## UML Modeling
 
-### Multi-Factor Authentication
+- Use Case Diagrams
+- Activity Diagrams
+- Class Diagrams
+- Sequence Diagrams
+- Communication Diagrams
+- State Machine Diagrams
 
-![Authentication class diagram](diagrams/class/multi-factor-authentication.png)
+## My Contributions
 
-### Consent Management
-
-![Consent management communication diagram](diagrams/communication/consent-management.png)
+- Requirements analysis and specification.
+- Documentation of functional and non-functional requirements.
+- Privacy and security requirements modeling.
+- UML-based system modeling.
+- Role-based access control workflow design.
 
 ## Project Status
 
-Academic analysis and design documentation. This repository does not contain an executable banking application, deployed services, or implementation test results.
+Completed academic requirements analysis and system design.
 
-## Academic Context and Portfolio
+This repository represents the analysis and design phase of a proposed banking system. It does not claim to provide an implemented, deployed, or production-ready banking application.
 
-Amirhossein Goudarzi — B.Sc. Computer Engineering, Islamic Azad University, Science and Research Branch (2026).
+## Academic Context
+
+B.Sc. in Computer Engineering
+
+Islamic Azad University, Science and Research Branch
+
+2026
+
+## Author
+
+Amirhossein Goudarzi
 
 - [GitHub Profile](https://github.com/Amirgz-83)
 - [Academic Portfolio](https://drive.google.com/drive/folders/1TVQPGc762U7eifwYbsXaxr45KKrOTgXE)
