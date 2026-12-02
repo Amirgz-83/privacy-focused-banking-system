@@ -1,6 +1,5 @@
 
-# Privacy-Focused Banking System
-
+### [Privacy-Focused Banking System](https://github.com/Amirgz-83/privacy-focused-banking-system)
 **Academic Software Engineering Project**
 
 ## Overview
