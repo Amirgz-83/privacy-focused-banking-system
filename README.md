@@ -61,6 +61,62 @@ The project explores how privacy, security, and controlled access can be incorpo
 - UML-based system modeling.
 - Role-based access control workflow design.
 
+
+## Project Deliverables
+
+| Deliverable | Description |
+|---|---|
+| Vision Document | Project objectives, stakeholders, and system scope |
+| Glossary | System terminology and domain concepts |
+| SRS | Software requirements and system specification |
+| UML Diagrams | 72 diagrams across six UML modeling categories |
+
+## Documentation
+
+- [Vision Document](docs/Vision.pdf)
+- [Project Glossary](docs/Glossary.pdf)
+- [Software Requirements Specification](docs/SRS.pdf)
+
+The original academic documentation is written in Persian.
+Selected UML diagrams use English technical terminology.
+
+## Selected Security and Privacy Models
+
+### Role-Based Access Control (RBAC)
+
+The role management model describes administrative
+role modifications, permission updates, and audit logging.
+
+![RBAC Communication Diagram](diagrams/communication/role-management.png)
+
+### Multi-Factor Authentication (MFA)
+
+The authentication model describes authentication
+services, OTP generation and validation, and notifications.
+
+![MFA Class Diagram](diagrams/class/multi-factor-authentication.png)
+
+### User Consent Management
+
+The consent management model describes retrieving,
+updating, and recording user consent decisions.
+
+![Consent Management Diagram](diagrams/communication/consent-management.png)
+
+## UML Diagram Collection
+
+| Diagram Type | Number |
+|---|---:|
+| Use Case | 12 |
+| Activity | 12 |
+| Class | 12 |
+| Sequence | 12 |
+| Communication | 12 |
+| State Machine | 12 |
+| **Total** | **72** |
+
+
+
 ## Project Status
 
 Completed academic requirements analysis and system design.
